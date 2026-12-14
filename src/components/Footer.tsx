@@ -44,10 +44,10 @@ export function Footer() {
         </div>
         <div className="mt-16 flex flex-col gap-4 border-t border-white/10 pt-8 text-xs sm:flex-row sm:items-center sm:justify-between">
           <p>
-            © {site.legalName}, {site.address.locality}.{" "}
+            © {new Date().getFullYear()} {site.legalName}, {site.address.locality}. All rights reserved.{" "}
             <Link href="/image-credits" className="underline-offset-2 hover:text-white hover:underline">Photo credits</Link>
             {" · "}
-            <Link href="/ola-uber-lonavala" className="underline-offset-2 hover:text-white hover:underline">Ola &amp; Uber in Lonavala</Link>
+            <Link href="/ola-uber-lonavala" className="underline-offset-2 hover:text-white hover:underline">Local taxi in Lonavala</Link>
           </p>
           <PoweredBy />
         </div>
