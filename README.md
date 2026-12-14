@@ -12,7 +12,7 @@ npm run build    # production build (all pages are statically pre-rendered)
 
 | What | Where |
 | --- | --- |
-| Phone, WhatsApp number, email, street address, hours | `src/data/site.ts` (search `TODO(owner)`) |
+| Email, street address, hours (phone and WhatsApp are set) | `src/data/site.ts` (search `TODO(owner)`) |
 | Google Business Profile + "review us" link, social links | `src/data/site.ts` |
 | Real customer reviews (never invented ones) | `src/data/content.ts` → `reviews` |
 | Per-km fares (optional; otherwise cards say "Instant quote") | `src/data/fleet.ts` → `ratePerKm` |

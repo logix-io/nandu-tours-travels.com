@@ -20,10 +20,10 @@ export const site = {
     logoLight: "/brand/thakur-ventures-light.png",
   },
 
-  // TODO(owner): replace with the real numbers. Use international format, digits only after "+".
-  phone: "+910000000000", // used for "Call now"
-  phoneDisplay: "+91 00000 00000",
-  whatsapp: "910000000000", // country code + number, no "+" or spaces
+  // Same number for calls and WhatsApp.
+  phone: "+918805354977", // used for "Call now" (tel: links, structured data)
+  phoneDisplay: "+91 88053 54977",
+  whatsapp: "918805354977", // country code + number, no "+" or spaces
   email: "", // optional, e.g. "bookings@nandu-tours-travels.com"
 
   address: {
