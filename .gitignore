@@ -43,5 +43,5 @@ next-env.d.ts
 .vercel
 .env*
 
-# ad render scratch
-/marketing/.build
+# marketing assets (kept local only)
+/marketing/
