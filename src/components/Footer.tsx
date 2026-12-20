@@ -57,6 +57,8 @@ export async function Footer() {
             <Link href="/image-credits" className="underline-offset-2 hover:text-white hover:underline">Photo credits</Link>
             {" · "}
             <Link href="/ola-uber-lonavala" className="underline-offset-2 hover:text-white hover:underline">Local taxi in Lonavala</Link>
+            {" · "}
+            <Link href="/lonavala-places-to-visit" className="underline-offset-2 hover:text-white hover:underline">Places to visit in Lonavala</Link>
           </p>
           <PoweredBy />
         </div>

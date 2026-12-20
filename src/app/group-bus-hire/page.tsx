@@ -8,7 +8,7 @@ import { WhatsAppButton } from "@/components/ContactButtons";
 import { Breadcrumbs, Section, SectionHeading, VehicleCard } from "@/components/ui";
 import { VehicleArt } from "@/components/VehicleArt";
 
-const title = "Bus & Tempo Traveller Hire in Lonavala for Groups, Weddings & Offsites";
+const title = "Bus & 12 Seater Van Hire in Lonavala for Groups";
 const description =
   "Hire a 12 seater Tata Winger or 20, 32 or 42 seater bus in Lonavala for corporate offsites, weddings, school trips and pilgrimages. Mumbai & Pune pickups. Group quote on WhatsApp.";
 
@@ -16,7 +16,7 @@ export const metadata = pageMetadata({
   title,
   description,
   path: "/group-bus-hire",
-  keywords: ["bus hire lonavala", "tempo traveller lonavala", "wedding bus lonavala", "corporate bus mumbai to lonavala", "32 seater bus pune"],
+  keywords: ["bus hire lonavala", "12 seater van lonavala", "wedding bus lonavala", "corporate bus mumbai to lonavala", "32 seater bus pune"],
 });
 
 const groupMsg = `Hi ${site.shortName}, I need group transport.\n• Occasion: \n• Headcount: \n• Date(s): \n• Pickup → Venue: \nPlease share options & fare.`;

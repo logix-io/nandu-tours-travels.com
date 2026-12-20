@@ -119,9 +119,14 @@ export default function Home() {
       <section className="overflow-hidden bg-navy-950 py-16 sm:py-24">
         <div className="mx-auto flex max-w-7xl flex-wrap items-end justify-between gap-6 px-5 lg:px-8">
           <SectionHeading dark eyebrow="Lonavala sightseeing" title="Day trips worth the drive." />
-          <Link href="/tours" className="reveal inline-flex items-center gap-1.5 font-semibold text-gold-400 hover:text-gold-500">
-            All tours <ArrowRightIcon className="size-5" />
-          </Link>
+          <div className="reveal flex flex-wrap gap-x-8 gap-y-3">
+            <Link href="/lonavala-places-to-visit" className="inline-flex items-center gap-1.5 font-semibold text-white/80 hover:text-white">
+              Places to visit in Lonavala <ArrowRightIcon className="size-5" />
+            </Link>
+            <Link href="/tours" className="inline-flex items-center gap-1.5 font-semibold text-gold-400 hover:text-gold-500">
+              All tours <ArrowRightIcon className="size-5" />
+            </Link>
+          </div>
         </div>
         <div className="rail mt-12 flex gap-5 overflow-x-auto px-5 pb-4 lg:px-[max(2rem,calc((100vw-80rem)/2+2rem))]">
           {tours.map((t) => <TourCard key={t.slug} t={t} />)}

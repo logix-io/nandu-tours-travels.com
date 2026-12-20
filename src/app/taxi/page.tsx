@@ -7,7 +7,7 @@ import { TripPlanner } from "@/components/TripPlanner";
 import { Breadcrumbs, RouteCard, Section, SectionHeading } from "@/components/ui";
 
 export const metadata = pageMetadata({
-  title: "Lonavala Taxi Service: Airport, Mumbai, Pune & Outstation Cabs",
+  title: "Lonavala Taxi & Cab Service: Airport & Outstation",
   description:
     "One-way and round-trip taxis from Lonavala to Mumbai Airport, Pune Airport, Mumbai, Pune, Mahabaleshwar, Shirdi, Alibag and more. Sedan, SUV, van or bus. Book on WhatsApp.",
   path: "/taxi",

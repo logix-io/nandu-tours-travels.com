@@ -25,20 +25,20 @@ export function Gallery() {
 
   return (
     <>
-      <ul className="rail -mx-5 flex gap-4 overflow-x-auto px-5 pb-2 lg:mx-0 lg:grid lg:grid-cols-4 lg:overflow-visible lg:px-0">
+      <ul className="rail -mx-5 flex gap-4 overflow-x-auto px-5 pb-2 lg:mx-0 lg:grid lg:grid-cols-3 lg:overflow-visible lg:px-0">
         {gallery.map((g, i) => (
           <li key={g.src} className="reveal w-[78vw] max-w-[360px] shrink-0 lg:w-auto lg:max-w-none">
             <button
               type="button"
               onClick={() => open(i)}
-              className="group relative block aspect-[4/5] w-full overflow-hidden rounded-[28px] bg-navy-900 text-left"
+              className="group relative block aspect-[4/5] w-full overflow-hidden lg:aspect-[4/3] rounded-[28px] bg-navy-900 text-left"
               aria-label={`View ${g.title} interior`}
             >
               <Image
                 src={g.src}
                 alt={g.alt}
                 fill
-                sizes="(min-width:1024px) 25vw, 78vw"
+                sizes="(min-width:1024px) 33vw, 78vw"
                 className="object-cover transition-transform duration-[1.2s] ease-apple group-hover:scale-105"
               />
               <span className="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-navy-950/10 to-transparent" />

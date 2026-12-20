@@ -10,7 +10,7 @@ export const site = {
   shortName: "Nandu Tours",
   legalName: "Nandu Tours and Travels",
   tagline: "Explore • Travel • Relax",
-  url: "https://nandu-tours-travels.com",
+  url: "https://www.nandu-tours-travels.com", // must match the address Vercel serves (the bare domain redirects here)
   // Logo source: branding/brand_thakur_venture.png. logo = original colours (structured data),
   // logoLight = white-text version for dark backgrounds (footer). TODO(owner): add the website URL if there is one.
   poweredBy: {
@@ -27,19 +27,21 @@ export const site = {
   email: "", // optional, e.g. "bookings@nandu-tours-travels.com"
 
   address: {
-    street: "", // TODO(owner): street / landmark, e.g. "Near Lonavala Railway Station"
+    street: "Bungalow No 40, Valvet Country Hotel, Vikas Valley, Gavliwada", // as on the Google Business Profile
     locality: "Lonavala",
     region: "Maharashtra",
     postalCode: "410401",
     country: "IN",
   },
-  geo: { lat: 18.7546, lng: 73.4062 },
+  geo: { lat: 18.7561443, lng: 73.4089892 }, // the Google Maps pin
   // TODO(owner): confirm. Used in Google structured data.
   hours: "Open 24 hours, 7 days",
   openingHoursSpec: { opens: "00:00", closes: "23:59" },
 
-  // TODO(owner): paste your Google Business Profile links once created/verified.
-  googleBusinessUrl: "",
+  // Google Business Profile (Maps listing). The map embed and "Get directions" use the listing name + pin.
+  googleBusinessUrl:
+    "https://www.google.com/maps/place/Nandu+Tours+And+Travels/@18.7561443,73.4089892,17z/data=!4m6!3m5!1s0x3be801238929ade3:0x6d9d6ced4672325c!8m2!3d18.7561443!4d73.4089892",
+  googleMapsName: "Nandu Tours And Travels",
   googleReviewUrl: "", // the "Ask for reviews" link from Google Business Profile
   social: { instagram: "", facebook: "", youtube: "" },
 

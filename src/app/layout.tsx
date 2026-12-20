@@ -6,6 +6,7 @@ import { site } from "@/data/site";
 import { businessJsonLd } from "@/lib/seo";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { LocationMap } from "@/components/LocationMap";
 import { MobileActionBar } from "@/components/MobileActionBar";
 import { JsonLd } from "@/components/JsonLd";
 import "./globals.css";
@@ -16,16 +17,16 @@ const kaushan = Kaushan_Script({ variable: "--font-kaushan", subsets: ["latin"],
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "Nandu Tours and Travels | Taxi, Car Rental & Bus Hire in Lonavala",
-    template: "%s | Nandu Tours and Travels, Lonavala",
+    default: "Taxi & Cab Service in Lonavala | Nandu Tours and Travels",
+    template: "%s | Nandu Tours",
   },
   description:
-    "Lonavala's trusted taxi & travels: Innova Crysta, Ertiga, Swift Dzire, 12 seater Winger and 20/32/42 seater buses with driver. Sightseeing, Mumbai & Pune airport transfers, outstation tours. Call or WhatsApp for an instant quote.",
+    "Local taxi and cab service in Lonavala (Lonavla) and Khandala: sightseeing tours, Mumbai & Pune airport cabs, outstation trips and 4 to 42 seater car and bus hire. 4.9★ on Google. Call or WhatsApp for a quote.",
   applicationName: site.name,
   keywords: [
-    "taxi in lonavala", "lonavala taxi service", "car rental lonavala", "tours and travels lonavala",
+    "taxi in lonavala", "cab in lonavala", "lonavala taxi service", "lonavla taxi", "lonavala sightseeing", "lonavala tourism", "car rental lonavala", "tours and travels lonavala",
     "lonavala sightseeing taxi", "lonavala to mumbai airport cab", "lonavala to pune taxi",
-    "innova crysta on rent lonavala", "tempo traveller lonavala", "bus hire lonavala", "12 seater winger lonavala",
+    "innova crysta on rent lonavala", "12 seater van lonavala", "bus hire lonavala", "12 seater winger lonavala",
   ],
   authors: [{ name: site.poweredBy.name }],
   creator: site.poweredBy.name,
@@ -36,7 +37,7 @@ export const metadata: Metadata = {
     locale: "en_IN",
     url: "/",
     siteName: site.name,
-    title: "Nandu Tours and Travels | Taxi & Bus Hire in Lonavala",
+    title: "Taxi & Cab Service in Lonavala | Nandu Tours and Travels",
     description: "Cars, vans and coaches with local drivers. Lonavala sightseeing, airport transfers and outstation trips.",
   },
   twitter: { card: "summary_large_image" },
@@ -64,6 +65,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <JsonLd data={businessJsonLd()} />
         <Header />
         <main id="main">{children}</main>
+        <LocationMap />
         <Footer />
         <MobileActionBar />
         <Analytics />

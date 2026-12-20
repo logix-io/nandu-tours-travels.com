@@ -16,6 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     page("/", 1, "weekly", ["/images/places/pawna-view-from-lohagad.webp"]),
     page("/fleet", 0.9, "monthly", gallery.map((g) => g.src)),
     page("/tours", 0.9),
+    page("/lonavala-places-to-visit", 0.9, "monthly", ["/images/places/tiger-point-lonavala.webp", "/images/places/bhushi-dam.webp", "/images/places/karla-caves.webp"]),
     page("/taxi", 0.9),
     page("/group-bus-hire", 0.8),
     page("/contact", 0.7),

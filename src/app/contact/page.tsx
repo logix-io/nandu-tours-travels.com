@@ -45,7 +45,7 @@ export default function ContactPage() {
                       target="_blank"
                       rel="noopener"
                     >
-                      Open in Google Maps
+                      See us on Google Maps
                     </a>
                   </dd>
                 </div>

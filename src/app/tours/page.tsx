@@ -8,7 +8,7 @@ import { Breadcrumbs, Section, SectionHeading } from "@/components/ui";
 import { ArrowRightIcon, ClockIcon, RouteIcon } from "@/components/icons";
 
 export const metadata = pageMetadata({
-  title: "Lonavala Tour Packages & Sightseeing by Car",
+  title: "Lonavala Sightseeing Tours & Packages by Cab",
   description:
     "Private Lonavala & Khandala sightseeing, monsoon waterfall drives, Lohagad & Karla Caves, Pawna Lake, Matheran, Mumbai darshan and Pune heritage tours by car or bus.",
   path: "/tours",
@@ -28,7 +28,7 @@ export default function ToursPage() {
           as="h1"
           eyebrow="Tours"
           title="Lonavala sightseeing tours and day trips."
-          lead="Private tours with hotel pickup and a local driver. Your group, your pace."
+          lead={<>Private tours by cab with hotel pickup and a local driver. Your group, your pace. New to the area? Start with our <Link href="/lonavala-places-to-visit" className="font-semibold text-navy-800 underline-offset-2 hover:underline">guide to places to visit in Lonavala</Link>.</>}
         />
         <div className="mt-14 space-y-6">
           {tours.map((t, i) => (

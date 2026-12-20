@@ -43,7 +43,7 @@ export const tours: Tour[] = [
       "In peak monsoon weekends we start early to beat the Bhushi Dam traffic.",
     ],
     recommended: ["Swift Dzire", "Ertiga", "Innova Crysta", "Winger 12"],
-    seoTitle: "Lonavala Sightseeing Tour by Car | Full Day Khandala Tour",
+    seoTitle: "Lonavala Sightseeing Tour by Cab | Full Day Khandala",
     seoDescription:
       "Full day Lonavala & Khandala sightseeing by private cab: Tiger Point, Lion's Point, Bhushi Dam, Karla & Bhaja Caves. Hotel pickup. Book on WhatsApp.",
     keywords: ["lonavala sightseeing", "lonavala local sightseeing taxi", "khandala tour package", "lonavala tour by car"],
@@ -71,7 +71,7 @@ export const tours: Tour[] = [
       "We avoid closed or unsafe spots based on daily local advisories.",
     ],
     recommended: ["Ertiga", "Innova Crysta", "Winger 12"],
-    seoTitle: "Lonavala Monsoon Tour | Waterfalls & Bhushi Dam by Cab",
+    seoTitle: "Lonavala Monsoon Waterfalls & Bhushi Dam Tour",
     seoDescription:
       "Private monsoon waterfall tour in Lonavala: Kune Falls, Tiger Point, Bhushi Dam, Rajmachi Point. Local driver, hotel pickup. Book on WhatsApp.",
     keywords: ["lonavala monsoon tour", "bhushi dam taxi", "lonavala waterfalls", "kune falls lonavala"],
@@ -95,7 +95,7 @@ export const tours: Tour[] = [
     ],
     goodToKnow: ["Good shoes recommended. Lohagad has ~500 steps.", "Driver waits at the base while you climb."],
     recommended: ["Swift Dzire", "Ertiga", "Innova Crysta", "Winger 12"],
-    seoTitle: "Lohagad Fort & Karla Caves Tour from Lonavala by Cab",
+    seoTitle: "Lohagad Fort & Karla Caves Tour from Lonavala",
     seoDescription:
       "Day trip from Lonavala to Lohagad Fort, Visapur, Bhaja & Karla Caves by private car. Driver waits at the base. Book on WhatsApp.",
     keywords: ["lohagad fort taxi", "karla caves lonavala", "lonavala fort tour"],
@@ -118,7 +118,7 @@ export const tours: Tour[] = [
     ],
     goodToKnow: ["Ideal for groups of friends. Wingers and coaches welcome.", "Return pickup timing is planned with your campsite."],
     recommended: ["Ertiga", "Innova Crysta", "Winger 12", "Coach 20"],
-    seoTitle: "Pawna Lake Taxi from Lonavala, Pune & Mumbai | Camping Transfer",
+    seoTitle: "Pawna Lake Taxi from Lonavala, Pune & Mumbai",
     seoDescription:
       "Book a cab to Pawna Lake camping from Lonavala, Pune or Mumbai. Cars, 12 seater Winger and buses for groups. Return pickup included on request.",
     keywords: ["pawna lake taxi", "pawna lake camping pickup", "lonavala to pawna lake cab"],
@@ -141,7 +141,7 @@ export const tours: Tour[] = [
     ],
     goodToKnow: ["Vehicles are not allowed beyond Dasturi Naka.", "Toy train timings vary by season."],
     recommended: ["Swift Dzire", "Ertiga", "Innova Crysta"],
-    seoTitle: "Lonavala to Matheran Taxi | Matheran Day Trip by Car",
+    seoTitle: "Lonavala to Matheran Taxi & Day Trip by Car",
     seoDescription:
       "Day trip from Lonavala to Matheran by private cab with driver. Drop at Dasturi Naka, wait and return. Book on WhatsApp.",
     keywords: ["lonavala to matheran taxi", "matheran day trip", "matheran cab"],
@@ -166,7 +166,7 @@ export const tours: Tour[] = [
     ],
     goodToKnow: ["Expressway & sea link tolls extra.", "Best on weekdays to avoid crowds at temples."],
     recommended: ["Swift Dzire", "Innova Crysta", "Winger 12", "Coach 32"],
-    seoTitle: "Mumbai Darshan from Lonavala by Car | Mumbai City Tour",
+    seoTitle: "Mumbai Darshan Tour from Lonavala by Car",
     seoDescription:
       "Full day Mumbai darshan from Lonavala: Gateway of India, Siddhivinayak, Haji Ali, Marine Drive. Private car or bus for groups. Book on WhatsApp.",
     keywords: ["mumbai darshan from lonavala", "lonavala to mumbai sightseeing", "mumbai city tour by car"],

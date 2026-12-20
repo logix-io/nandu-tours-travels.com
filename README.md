@@ -29,7 +29,7 @@ sitemap entry and structured data automatically.
 1. Push this folder to a GitHub repo and import it in Vercel (framework: Next.js, no settings needed).
 2. In Vercel → Project → Domains, add `nandu-tours-travels.com` and `www.nandu-tours-travels.com`, then set the DNS records Vercel shows at your domain registrar.
 3. Enable **Analytics** and **Speed Insights** in the Vercel dashboard. Call and WhatsApp clicks are tracked as `call_click` / `whatsapp_click` events, with the page section as `source`.
-4. Submit `https://nandu-tours-travels.com/sitemap.xml` in Google Search Console.
+4. Submit `https://www.nandu-tours-travels.com/sitemap.xml` in Google Search Console.
 
 ## What's built in for SEO
 

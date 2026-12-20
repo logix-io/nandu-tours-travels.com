@@ -6,7 +6,7 @@ import { CtaBand } from "@/components/CtaBand";
 import { Breadcrumbs, Section, SectionHeading, VehicleCard } from "@/components/ui";
 
 export const metadata = pageMetadata({
-  title: "Our Fleet: Cars, Tempo Travellers & Buses on Rent in Lonavala",
+  title: "Cars, 12 Seater Vans & Buses on Rent in Lonavala",
   description:
     "Innova Crysta, Ertiga, Swift Dzire, Celerio, 12 seater Tata Winger and 20, 32 & 42 seater buses on rent with driver in Lonavala. All white, yellow-plate commercial vehicles.",
   path: "/fleet",
